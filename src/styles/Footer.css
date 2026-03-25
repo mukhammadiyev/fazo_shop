@@ -1,0 +1,156 @@
+footer {
+	width: 100%;
+	background-color: var(--main-black);
+}
+
+.footer_container {
+	padding: 40px 80px !important;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	gap: 40px;
+	flex-wrap: wrap;
+}
+
+.logo_socials {
+	width: 260px;
+	min-width: 200px;
+	height: 300px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.footer_logo {
+	width: 120px;
+	height: 36px;
+	margin-bottom: 45px;
+}
+
+.logo_socials > p,
+.logo_socials a {
+	font: 400 14px/180% var(--gotham);
+	letter-spacing: 0;
+	color: #fff;
+	text-decoration: none;
+}
+
+.socials {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.socials i {
+	width: 35px;
+	height: 35px;
+	border: 1px solid #8f8e94;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	font-size: 16px;
+	color: #8f8e94;
+	cursor: pointer;
+	transition: 0.5s;
+}
+
+.socials i:hover {
+	color: #fff;
+	background-color: var(--main-red);
+	border-color: var(--main-red);
+}
+
+.mobile_social {
+	display: none;
+}
+
+.footer_links {
+	width: max-content;
+	display: flex;
+	gap: 138px;
+	flex-wrap: wrap;
+	flex-direction: row;
+}
+
+.footer_links ul {
+	display: flex;
+	flex-direction: column;
+	gap: 13px;
+	min-width: 134px;
+}
+
+.footer_links ul li h3 {
+	color: #fff;
+	font: 400 20px/100% var(--gotham);
+	margin-bottom: 12px;
+	
+}
+
+.footer_links ul li span {
+	text-decoration: none;
+	color: var(--main-gray);
+	font: 400 18px/130% var(--nunito);
+	transition: color 0.3s;
+}
+
+.footer_links ul li span:hover {
+	color: var(--main-red);
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+	.footer_container {
+		padding: 30px 20px 110px 20px !important;
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.footer_links {
+		flex-direction: column;
+		gap: 43px;
+		background-color: transparent;
+	}
+
+	.logo_socials {
+		margin-bottom: 0;
+		height: max-content;
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	.footer_logo {
+		margin-bottom: 10px;
+	}
+
+	.desktop_social {
+		display: none;
+	}
+
+	.mobile_social {
+		display: flex;
+	}
+}
+
+@media (max-width: 460px) {
+	.container.footer_container {
+		padding: 20px 20px 116px 20px !important;
+		height: max-content;
+		flex-direction: column;
+	}
+
+	.footer_links {
+		flex-direction: column;
+		gap: 43px;
+		background-color: transparent;
+	}
+
+	.logo_socials {
+		margin-bottom: 0;
+		height: max-content;
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+}

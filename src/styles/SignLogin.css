@@ -1,0 +1,104 @@
+.signUpBackdrop {
+	width: 100%;
+	height: 100vh;
+	background-color: #fff;
+	position: fixed;
+	top: 0;
+	left: 0;
+}
+
+.signUp-container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.signUp-wrapper {
+	margin-top: 60px;
+	width: 560px;
+	min-height: 450px;
+	background-color: #fff;
+	border: 1px solid var(--main-gray);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 48px 72px;
+	text-align: center;
+	border-radius: 20px;
+}
+
+/* .signUp-wrapper * {
+	border: 1px solid red;
+} */
+
+.signUp-title {
+	font-size: 28px;
+	margin-bottom: 32px;
+	font-weight: 600;
+	width: 100%;
+}
+
+.signWays-wrapper{
+	width: 100%;
+}
+
+.signWays-wrapper button{
+	width: 48%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 14px 50px;
+	cursor: pointer;
+	font-size: 20px;
+	font-weight: bold;
+	color: gray;
+	background-color: #fff;
+	border: 1px solid var(--main-gray);
+	cursor: pointer;
+}
+
+.signUp-wrapper form{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.crosser{
+	font-size: 20px;
+	width: 100%;
+	padding: 14px 0;
+	color: gray;
+	font-weight: bold;
+}
+
+.signUp-wrapper form label , 
+.signUp-wrapper form label span{
+	display: block;
+}
+
+.signUp-wrapper form label {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	text-align: start;
+}
+
+.signUp-wrapper form label input{
+	padding: 16px 17px;
+	border-radius: 10px;
+	outline: none;
+	font-size: 16px;
+}
+
+.signUp-wrapper form label span{
+	font-size: 20px;
+	font-weight: bold;
+	margin-bottom: 12px;
+}
+
+.signUp-btn{
+	align-self: center;
+	width: 100% !important;
+	margin-bottom: 20px;
+}

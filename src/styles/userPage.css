@@ -1,0 +1,196 @@
+.userPage-container {
+	display: flex;
+	flex-direction: column;
+	padding-bottom: 80px;
+}
+
+.userPage-navigation {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.userPage-icon {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f7f7f7;
+	font-size: 20px;
+	color: var(--main-gray);
+}
+
+.userPage-content-wrapper {
+	display: flex;
+	align-items: start;
+	gap: 30px;
+}
+
+.user-fast-actions {
+	width: 360px;
+	display: flex;
+	flex-direction: column;
+	border-right: 2px solid #f2f2f2;
+	position: sticky;
+	top: 20px;
+}
+
+.user-mini-about {
+	width: 100%;
+	height: 110px;
+	padding: 30px 0;
+	border-bottom: 2px solid #f2f2f2;
+}
+
+.user-mini-about-content {
+	width: max-content;
+	height: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.user-mini-about-content .user-mini-info {
+	display: flex;
+	flex-direction: column;
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+}
+
+.user-mini-about-content .user-mini-info span {
+	color: var(--link-gray);
+	font-size: 15px;
+}
+
+.fast-actions-list {
+	width: 100%;
+	padding: 30px 0;
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+.fast-actions-list li {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+}
+
+.fast-actions-list li .fast-action {
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+	color: #202020;
+	border: none;
+	background-color: transparent;
+	outline: none;
+}
+
+/* user Main Data */
+
+.userPersonal-wrapper {
+	/* border: 1px solid black; */
+	display: flex;
+	flex-wrap: wrap;
+	gap: 30px;
+}
+
+.userPersonalData-card {
+	min-width: 48%;
+	min-height: 250px;
+	border: 1px solid #d7d7d7;
+	display: flex;
+	flex-direction: column;
+	border-radius: 4px;
+}
+
+.userPersonalData-card .info-change {
+	width: 100%;
+	height: 80px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid #d7d7d7;
+	padding: 15px;
+}
+
+.userPersonalData-card .info-change .info-icon {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+}
+
+.userPersonalData-card .changeBtn {
+	background-color: transparent;
+	color: var(--main-red);
+}
+
+.userPersonalData-card-content {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	padding: 20px;
+}
+
+.userPersonalData-card-content .mainTextContent {
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 150%;
+	font-family: var(--gotham);
+}
+
+.userPersonalData-card-content .secondaryTextContent {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: #626364;
+	font-family: var(--gotham);
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.userPersonalData-card-content .flex {
+	gap: 15px;
+}
+
+.userPersonalData-card-content input[type='text'] , .userPersonalData-card-content input[type='number'] {
+	width: 100%;
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 180%;
+	border: 1px solid #e0e0e0;
+	border-radius: 5px;
+	padding: 12px 10px 12px 20px;
+	outline: none;
+	margin-bottom: 8px;
+}
+
+.userPersonalData-card-content .orOther {
+	gap: 10px;
+	font-weight: 400;
+	font-size: 14px;
+}
+
+.userPersonalData-card-content .orOther input {
+	width: 18px;
+	height: 18px;
+	margin-bottom: 10px;
+}
+
+.changerBtns {
+	margin-top: auto;
+}

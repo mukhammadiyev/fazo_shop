@@ -1,0 +1,149 @@
+/* ! fonts */
+@import url(https://fonts.googleapis.com/css2?family=Nunito:wght@100;200;300;400;500;600;800;900&display=swap);
+@font-face {
+	font-family: 'Gotham Pro';
+	src: url(/fonts/gothampro_medium.ttf);
+	font-weight: 400;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-weight: 400;
+	font-family: var(--nunito);
+}
+
+input[type='checkbox'] {
+	accent-color: var(--main-red);
+}
+
+:root {
+	--gotham: 'Gotham Pro';
+	--nunito: 'Nunito', sans-serif;
+	--main-red: #ed3729;
+	--main-gray: #909090;
+	--main-black: #202020;
+	--link-gray: #626364;
+}
+
+.container {
+	width: 100%;
+	max-width: 1600px;
+	margin: 0 auto;
+	padding: 0 80px;
+}
+
+ul li {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+}
+
+.btn {
+	width: max-content;
+	background-color: var(--main-red);
+	color: #fff;
+	font-family: var(--nunito);
+	padding: 10px 20px;
+	border: 1px solid var(--main-red);
+	outline: none;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 11px;
+	font-size: 16px;
+	font-weight: 600;
+	border-radius: 5px;
+}
+
+.sticky {
+	position: sticky;
+	background-color: #fff;
+}
+
+.none {
+	display: none !important;
+}
+
+.flex {
+	display: flex !important;
+}
+
+.between {
+	justify-content: space-between;
+}
+
+.flex-1 {
+	flex: 1;
+}
+
+.default-flex{
+	display: flex !important;
+}
+
+.page-navigation {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 24px;
+}
+
+.link-wrapper {
+	font-weight: 400;
+	font-style: Regular;
+	font-size: 15px;
+	line-height: 180%;
+	font-family: var(--gotham);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	color: var(--main-gray);
+}
+
+.link-wrapper .page-link {
+	color: var(--link-gray);
+}
+
+.product-page-count {
+	font-family: var(--gotham);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 180%;
+	color: var(--main-gray);
+}
+
+.clear-btn {
+	border: none;
+	outline: none;
+	cursor: pointer;
+	background-color: transparent;
+}
+
+.flex.gap8{
+	gap: 8px;
+}
+
+.activated-text{
+	color: var(--main-red) !important;
+}
+
+@media (max-width: 450px) {
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	.container {
+		width: 100%;
+		max-width: 100%;
+		padding: 0 15px !important;
+	}
+}

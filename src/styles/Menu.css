@@ -1,0 +1,134 @@
+.menu_backdrop {
+	width: 100%;
+	height: 100%;
+	position: fixed;
+	top: 0;
+	left: 0;
+	backdrop-filter: blur(2px);
+	background-color: #00000033;
+	z-index: 20;
+}
+
+.menu_modal {
+	width: 90%;
+	background-color: #fff;
+	height: 100%;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	padding: 16px;
+}
+
+.menu_modal .close_menu {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	cursor: pointer;
+	font-size: 28px;
+	color: #333;
+}
+
+.menu_logo {
+	width: 130px;
+}
+
+.menu_login_register {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.menu_login_register a {
+	text-decoration: none;
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 180%;
+	letter-spacing: 0%;
+	color: #202020;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.border_land {
+	height: 30px;
+	width: 2px;
+	background-color: #e0e0e0;
+}
+
+.menu_login_register a .user_image {
+	width: 50px;
+	height: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	background-color: #f2f2f2;
+}
+
+.menu_links {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.menu_links li {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.menu_links li img {
+	width: 25px;
+	height: 25px;
+}
+
+.menu_links li a {
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 180%;
+	letter-spacing: 0%;
+	color: #202020;
+}
+
+.change_lang {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+}
+
+.change_lang button {
+	font-size: 16px;
+	width: 70px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid #909090;
+	background-color: transparent;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.change_lang button:hover {
+	background-color: #ed3729;
+	color: #f2f2f2;
+}
+
+.menu_tel {
+	font-size: 18px;
+	color: #000;
+	display: flex;
+	align-items: center;
+	gap: 7px;
+}
+
+.menu_tel i {
+	font-size: 20px;
+	color: #909090;
+}
